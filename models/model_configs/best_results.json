@@ -1,0 +1,79 @@
+{
+    "Ridge Regression": {
+        "best_params": {
+            "alpha": 1
+        },
+        "cv_mae_mean": 9.780042905501446,
+        "cv_mae_std": 0.7471949944615314,
+        "cv_r2_mean": 0.8240333739123271,
+        "cv_r2_std": 0.025000851839235803
+    },
+    "Random Forest": {
+        "best_params": {
+            "max_depth": null,
+            "max_features": "log2",
+            "min_samples_leaf": 1,
+            "min_samples_split": 2,
+            "n_estimators": 500
+        },
+        "cv_mae_mean": 9.080316271357123,
+        "cv_mae_std": 1.058661470089998,
+        "cv_r2_mean": 0.8396392201839186,
+        "cv_r2_std": 0.02961457366496216
+    },
+    "XGBoost": {
+        "best_params": {
+            "colsample_bytree": 0.7,
+            "learning_rate": 0.05,
+            "max_depth": 10,
+            "n_estimators": 500,
+            "reg_alpha": 0,
+            "reg_lambda": 10,
+            "subsample": 1.0
+        },
+        "cv_mae_mean": 8.64510440826416,
+        "cv_mae_std": 0.9692892149659409,
+        "cv_r2_mean": 0.8507676124572754,
+        "cv_r2_std": 0.026892928074867133
+    },
+    "CatBoost": {
+        "best_params": {
+            "depth": 8,
+            "iterations": 1000,
+            "l2_leaf_reg": 9,
+            "learning_rate": 0.1
+        },
+        "cv_mae_mean": 8.81618858590949,
+        "cv_mae_std": 1.110161450198134,
+        "cv_r2_mean": 0.844758184977127,
+        "cv_r2_std": 0.03639981369154341
+    },
+    "KNN Regressor": {
+        "best_params": {
+            "metric": "manhattan",
+            "n_neighbors": 5,
+            "weights": "distance"
+        },
+        "cv_mae_mean": 9.34939474916582,
+        "cv_mae_std": 1.1922041157096068,
+        "cv_r2_mean": 0.8280496990243208,
+        "cv_r2_std": 0.035463545105411706
+    },
+    "MLP Regressor": {
+        "best_params": {
+            "activation": "relu",
+            "alpha": 0.001,
+            "hidden_layer_sizes": [
+                100
+            ],
+            "learning_rate": "adaptive",
+            "learning_rate_init": 0.0001,
+            "max_iter": 500,
+            "solver": "lbfgs"
+        },
+        "cv_mae_mean": 9.574538424395964,
+        "cv_mae_std": 0.6556593757864149,
+        "cv_r2_mean": 0.8023061354147331,
+        "cv_r2_std": 0.03243244749976815
+    }
+}
