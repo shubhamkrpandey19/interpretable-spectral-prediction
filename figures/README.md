@@ -12,13 +12,14 @@ Where each figure and table in the paper and Supporting Information comes from.
 | Fig 2 | KR2 simulation system | structure image (PyMOL/VMD) | `md/system_preparation/` |
 | Fig 3 | XGBoost parity plot (test set) | data only | `models/selected_six/xgboost_best.pkl`, `data/splits/` |
 | Fig 4 | SHAP summary (XGBoost, test set) | `ml/tune_hyperparameters.py` | `models/selected_six/xgboost_best.pkl`, `data/splits/` |
-| Fig 5 | Pocket volume (A), pocket hydration (B) | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig 5A | Pocket volume | calculated with ParKVFinder (not included) | MD output files (not included) |
+| Fig 5B | Pocket hydration | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
 | Fig 6 | Retinal RMSD | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
 | Fig 7 | β-ionone ring – Cα153 distance | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
 | Fig 8 | Retinal torsions and angle | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig 9 | PSB hydrogen bonds | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig 9 | PSB hydrogen bonds | calculated outside the notebook (not included) | MD output files (not included) |
 | Fig 10 | PSB–Asp116 / PSB–Asp251 distances | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig 11 | Bond lengths and BLA | `md/analysis/md_analysis.ipynb` (BLA section) | `qmmm/bla/bond_lengths.csv` |
+| Fig 11 | Bond lengths and BLA | data only | `qmmm/bla/bond_lengths.csv` |
 
 ## Supporting Information
 

@@ -20,8 +20,9 @@ Frames saved every 100 ps; analysis used every 10th frame (1 ns, 1,001 frames).
 
 ## analysis/
 `md_analysis.ipynb`: analysis of the three replicates (mean ± SD)
-for the MD figures (Figs 5–10, S11–S18), using MDAnalysis and
+for Figs 5B, 6, 7, 8, 10 and S11–S18, using MDAnalysis and
 GROMACS output. It reads the processed trajectories and GROMACS output
-files, which are not included here.
+files, which are not included here. Pocket volume (Fig 5A, ParKVFinder) and hydrogen
+bonds (Fig 9) were calculated separately; BLA (Fig 11) is in `qmmm/bla/`.
 
 Trajectories are not included because of their size (available on request).
