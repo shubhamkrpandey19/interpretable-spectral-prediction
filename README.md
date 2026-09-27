@@ -1,5 +1,56 @@
-# interpretable-spectral-prediction
-Interpretable ML framework for λmax prediction in microbial rhodopsins.
+# Interpretable spectral prediction of microbial rhodopsins
 
+Code and data for:
 
-The main structure of this repo will incluyde:
+> **From Sequence to Mechanism: Interpretable Machine Learning and
+> Multiscale Molecular Validation of Spectral Tuning in Microbial
+> Rhodopsins**
+> Shubham Kumar Pandey, Aajinkya Naik, Jagdish Suresh Patel
+
+![Graphical abstract](figures/graphical_abstract.png)
+
+We predict the absorption maximum (λmax) of 878 microbial rhodopsins
+from one-hot encoded residues around the retinal chromophore
+(XGBoost: test R² = 0.91, MAE = 6.5 nm), interpret the model with SHAP,
+and study two SHAP-prioritised KR2 mutants (G153V, S254M) with 3 × 1 μs
+MD simulations and QM/MM bond-length alternation analysis.
+
+## Repository structure
+
+| Folder | Contents |
+|---|---|
+| `data/` | Alignment, encoded features, feature lists, train/test split |
+| `ml/` | Encoding, preprocessing, model training, tuning, SHAP, k-means |
+| `models/` | Trained models (13 baseline, 6 tuned) and their settings |
+| `md/` | MD system inputs, GROMACS parameters, analysis notebook |
+| `qmmm/` | Clustering, representative structures, QSite inputs, bond lengths |
+| `figures/` | Which code and data produce each figure and table |
+| `environment/` | Python package versions |
+
+Each folder has its own README.
+
+## Quick start (machine learning)
+
+```bash
+pip install -r environment/requirements.txt
+python ml/encode_residues.py
+python ml/preprocess.py
+python ml/train_baseline_models.py
+python ml/tune_hyperparameters.py --evaluate-only models/selected_six
+```
+
+Run all commands from the repository root. Outputs go to `work/`.
+
+## Not included
+- The original dataset table (see `data/raw/README.md`)
+- MD trajectories (available on request)
+- Schrödinger `.mae` structure files and QSite outputs
+
+## Citation
+Please cite the paper above (citation details will be added on publication).
+
+## Contact
+Jagdish Suresh Patel (corresponding author): jspatel@uidaho.edu
+
+## License
+MIT (see `LICENSE`).
