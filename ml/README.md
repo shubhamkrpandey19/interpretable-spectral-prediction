@@ -1,6 +1,6 @@
 # Machine learning
 
-Scripts for λmax prediction from one-hot encoded chromophore-proximal
+Scripts for λ<sub>max</sub> prediction from one-hot encoded chromophore-proximal
 residues. Run all commands from the repository root. Outputs go to
 `work/` (not tracked by git).
 

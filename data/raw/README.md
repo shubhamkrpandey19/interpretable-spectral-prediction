@@ -1,6 +1,6 @@
 # Raw dataset
 
-The microbial rhodopsin dataset (sequences, experimental λmax values and metadata) was curated by
+The microbial rhodopsin dataset (sequences, experimental λ<sub>max</sub> values and metadata) was curated by
 Inoue et al. The original table is not included in this folder. Download it from Supplementary
 Data 1 of:
 
@@ -17,4 +17,4 @@ The following files in this repository are derived from that 878-sequence set:
 
 - `data/alignment/finaldataset_duplicatefree_with5zim.fas`: multiple sequence alignment of the
   878 sequences plus the bacteriorhodopsin reference (PDB 5ZIM)
-- `data/processed/imp24encoded.csv`: sequence names, λmax (nm) and one-hot encoded features
+- `data/processed/imp24encoded.csv`: sequence names, λ<sub>max</sub> (nm) and one-hot encoded features

@@ -28,8 +28,8 @@ Where each figure and table in the paper and Supporting Information comes from.
 | Fig S2 | K-means elbow plot and PCA clusters | `ml/kmeans_clustering.py` | `data/processed/imp24encoded.csv` |
 | Fig S3 | Sequences per wild-type family | data only | original dataset (`data/raw/README.md`) |
 | Fig S4 | Sequence length distribution | data only | `data/alignment/finaldataset_duplicatefree_with5zim.fas` |
-| Fig S5 | λmax distribution | data only | `data/alignment/labels.csv` |
-| Fig S6 | λmax in training and test sets | data only | `data/splits/y_train.csv`, `data/splits/y_test.csv` |
+| Fig S5 | λ<sub>max</sub> distribution | data only | `data/alignment/labels.csv` |
+| Fig S6 | λ<sub>max</sub> in training and test sets | data only | `data/splits/y_train.csv`, `data/splits/y_test.csv` |
 | Fig S7 | 13 baseline models | `ml/train_baseline_models.py` | `models/baseline/` |
 | Fig S8 | 5-fold and 10-fold CV scores | data only; per-fold scores are written by `ml/tune_hyperparameters.py` (`--cv 5` / `--cv 10`, `cv_scores_all.json`) | 5-fold summary in `models/model_configs/best_results.json` |
 | Fig S9 | Parity plots of the six tuned models | data only | `models/selected_six/`, `data/splits/` |

@@ -2,7 +2,7 @@
 
 Inputs for the machine-learning part. All files are derived from the
 Inoue et al. (2021) dataset (see `raw/README.md`): 878 microbial
-rhodopsin sequences with experimental λmax (nm).
+rhodopsin sequences with experimental λ<sub>max</sub> (nm).
 
 ## alignment/
 - `finaldataset_duplicatefree_with5zim.fas`: multiple sequence alignment
@@ -30,5 +30,5 @@ rhodopsin sequences with experimental λmax (nm).
 - `X_train_lasso.csv` (702 × 70), `y_train.csv` (702 × 1)
 - `X_test_lasso.csv` (176 × 70), `y_test.csv` (176 × 1)
 
-80:20 split stratified on λmax (5 quantile bins, seed 42). The lowest and
-highest λmax are forced into the training set.
+80:20 split stratified on λ<sub>max</sub> (5 quantile bins, seed 42). The lowest and
+highest λ<sub>max</sub> are forced into the training set.

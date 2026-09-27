@@ -9,7 +9,7 @@ Code and data for:
 
 ![Graphical abstract](figures/graphical_abstract.png)
 
-We predict the absorption maximum (λmax) of 878 microbial rhodopsins
+We predict the absorption maximum (λ<sub>max</sub>) of 878 microbial rhodopsins
 from one-hot encoded residues around the retinal chromophore
 (XGBoost: test R² = 0.91, MAE = 6.5 nm), interpret the model with SHAP,
 and study two SHAP-prioritised KR2 mutants (G153V, S254M) with 3 × 1 μs
