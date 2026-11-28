@@ -34,9 +34,20 @@ Where each figure and table in the paper and Supporting Information comes from.
 | Fig S7 | 13 baseline models | `ml/train_baseline_models.py` | `models/baseline/` |
 | Fig S8 | 5-fold and 10-fold CV scores | data only; per-fold scores are written by `ml/tune_hyperparameters.py` (`--cv 5` / `--cv 10`, `cv_scores_all.json`) | 5-fold summary in `models/model_configs/best_results.json` |
 | Fig S9 | Parity plots of the six tuned models | data only | `models/selected_six/`, `data/splits/` |
-| Fig S10 | Reverse ablation | data only | `data/processed/reverse_ablation/` |
-| Figs S11–S18 | MD analyses | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig S10 | Reverse ablation: radar charts of CV MAE (A) and test MAE (B) | data only; the plotted values are Table S4, written by `ml/reverse_ablation.py` | `results/reverse_ablation/table_s4_*.csv` |
+| Fig S11 | Protein backbone RMSD | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig S12 | Per-residue Cα RMSF | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig S13 | Helix RMSD (H4, H6, H7) | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig S14 | Inter-helix distance H2–H7 | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig S15 | Retinal atomic RMSF | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig S16 | Retinal torsion angles | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig S17 | Retinal radius of gyration | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
+| Fig S18 | Hydrophobic contact occupancy | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
 | Table S1 | MSA ↔ BR ↔ KR2 numbering | — | `data/alignment/` |
 | Table S2 | Default hyperparameters | `ml/train_baseline_models.py` | `models/model_configs/baseline_parameters.yaml` |
 | Table S3 | Tuned hyperparameters | `ml/tune_hyperparameters.py` | `models/model_configs/best_results.json` |
-| Tables S4–S6 | Retinal bond lengths and BLA | — | `qmmm/bla/bond_lengths.csv` |
+| Table S4 | Reverse ablation: CV and test MAE of the six models after adding each residue | `ml/reverse_ablation.py` | `results/reverse_ablation/table_s4_cv_mae.csv`, `table_s4_test_mae.csv` |
+| Table S5 | SHAP importance of the nine added positions (XGBoost) | `ml/reverse_ablation.py` | `results/reverse_ablation/table_s5_shap.csv` |
+| Table S6 | Retinal bond lengths and BLA, WT | — | `qmmm/bla/bond_lengths.csv` |
+| Table S7 | Retinal bond lengths and BLA, G153V | — | `qmmm/bla/bond_lengths.csv` |
+| Table S8 | Retinal bond lengths and BLA, S254M | — | `qmmm/bla/bond_lengths.csv` |

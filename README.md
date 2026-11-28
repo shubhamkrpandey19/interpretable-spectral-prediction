@@ -3,7 +3,7 @@
 Code and data for:
 
 > **From Sequence to Mechanism: Interpretable Machine Learning and
-> Multiscale Molecular Validation of Spectral Tuning in Microbial
+> Multiscale Molecular Analysis of Spectral Tuning in Microbial
 > Rhodopsins**
 > Shubham Kumar Pandey, Aajinkya Naik, Jagdish Suresh Patel
 
@@ -24,6 +24,7 @@ MD simulations and QM/MM bond-length alternation analysis.
 | `models/` | Trained models (13 baseline, 6 tuned) and their settings |
 | `md/` | MD system inputs, GROMACS parameters, analysis notebook |
 | `qmmm/` | Clustering, representative structures, QSite inputs, bond lengths |
+| `results/` | Reverse ablation tables (Tables S4, S5) |
 | `figures/` | Which code and data produce each figure and table |
 | `environment/` | Python package versions |
 
