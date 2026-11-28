@@ -54,6 +54,15 @@ pip install -r environment/requirements.txt
    ```
    Writes `work/clustering/`.
 
+6. **Reverse ablation** (Table S4, Table S5, Fig S10)
+   ```bash
+   python ml/reverse_ablation.py
+   ```
+   Adds each of the nine excluded chromophore-proximal residues back to the
+   model one at a time, keeping the split, the 70 baseline features, the
+   folds and the hyperparameters fixed. Takes about 4 minutes. Writes
+   `work/ablation/`; the same tables are in `results/reverse_ablation/`.
+
 ## Notes
 - The split and LassoCV use `random_state=42`, so steps 1–2 reproduce
   the shipped data exactly. The models have no fixed seed (as in the
