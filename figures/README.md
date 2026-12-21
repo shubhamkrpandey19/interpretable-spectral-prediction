@@ -6,7 +6,7 @@ The figures and tables of the paper and the Supporting Information.
 
 | Figure | Content |
 |---|---|
-| Graphical abstract | Study overview |
+| Graphical abstract | Workflow of the study: sequence encoding of the key residues, machine learning prediction of λ<sub>max</sub> and SHAP interpretation, MD of the predicted mutations, and QM/MM bond-length alternation |
 | Fig 1 | Machine learning framework for predicting the absorption maximum (λ<sub>max</sub>) |
 | Fig 2 | Wild-type KR2 rhodopsin simulation system |
 | Fig 3 | Parity plot of experimental and XGBoost-predicted λ<sub>max</sub> |
