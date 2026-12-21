@@ -19,9 +19,16 @@ QM region: retinal chromophore (LYR255); QM/MM boundary between
 LYR255 Cγ (QM) and Cβ (MM), capped with hydrogen.
 The `.mae` structure files named in `MAEFILE:` are not included.
 
+## qsite_outputs/
+The QSite output structure of each job, gzip-compressed Maestro format
+(19 files, `{rep}_{system}_cluster_{n}_qsite_output.maegz`). These are
+the full optimised systems, with the QM/MM energy, HOMO and LUMO stored
+alongside the coordinates. Open them in Maestro. The local directory
+recorded in `s_m_Source_Path` has been removed.
+
 ## optimized_retinal/
 The QM/MM-optimised LYR255 residue from each QSite job, extracted from
-the `.01.mae` output (19 files, 68 atoms each):
+`qsite_outputs/` for readers without Maestro (19 files, 68 atoms each):
 `{rep}_{system}_cluster_{n}_retinal_optimized.pdb`. The bond lengths in
 `bla/bond_lengths.csv` (`optimized_A`) are measured from these
 coordinates; the rest of the optimised system is not included.
