@@ -1,0 +1,23 @@
+MAEFILE: rep3_G153V.mae
+&gen
+vshift=1.0
+iuhf=0
+basis=6-31G*
+maxit=100
+igeopt=1
+molchg=1
+trust=0.5
+dftname=b3lyp
+mmqm=1
+impversion=extrahuge
+iacc=1
+&
+entry_name: 
+&mmkey
+mmimjobtype=1024
+qsite_ff="S-OPLS"
+&
+&qmregion
+  hcapqm   hcapmm
+    4005     4002
+&
