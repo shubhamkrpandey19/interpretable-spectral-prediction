@@ -22,7 +22,7 @@ MD simulations and QM/MM bond-length alternation analysis.
 | `data/` | Alignment, encoded features, feature lists, train/test split |
 | `ml/` | Encoding, preprocessing, model training, tuning, SHAP, k-means |
 | `models/` | Trained models (13 baseline, 6 tuned) and their settings |
-| `md/` | MD system inputs, GROMACS parameters, analysis notebook |
+| `md/` | MD system inputs and GROMACS parameters |
 | `qmmm/` | Clustering, representative structures, QSite inputs, bond lengths |
 | `results/` | Reverse ablation tables (Tables S4, S5) |
 | `figures/` | List of the figures and tables in the paper and the Supporting Information |
