@@ -10,8 +10,9 @@ rhodopsin sequences with experimental λ<sub>max</sub> (nm).
   reference (PDB 5ZIM, first record). 487 columns.
 - `imp24.txt`: the 24 alignment columns used as features.
 - `within5A.txt`: the 24 columns plus 9 more within 5 Å of retinal (33).
-- `labels.csv` (878 × 2): Name and lmax (nm) for each sequence, in alignment
-  order (reference excluded). Used by `ml/encode_residues.py`.
+- `labels.csv` (878 × 3): Name, lmax (nm) and Wildtype (the wild-type family the
+  sequence belongs to, 75 families) for each sequence, in alignment order (reference
+  excluded). `ml/encode_residues.py` uses Name and lmax.
 
 ## processed/
 - `imp24encoded.csv` (878 × 506): Name, lmax and 504 one-hot features
