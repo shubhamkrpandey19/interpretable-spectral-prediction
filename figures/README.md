@@ -13,7 +13,7 @@ The figures and tables of the paper and the Supporting Information.
 | Fig 4 | SHAP summary plot for the XGBoost model on the test set |
 | Fig 5 | Retinal-binding pocket volume (A) and hydration (B) |
 | Fig 6 | Root mean square deviation of the retinal chromophore |
-| Fig 7 | Distance between the β-ionone ring centre of mass and the Cα atom of residue 153 |
+| Fig 7 | Distance between the β-ionone ring centre of mass and the Cα atom of residue 153 in helix 4 |
 | Fig 8 | Torsional and geometric descriptors of retinal conformation |
 | Fig 9 | Hydrogen bonding at the retinal protonated Schiff base |
 | Fig 10 | Distance between the protonated Schiff base nitrogen and the carboxylate carbon of Asp116 (A) and Asp251 (B) |
@@ -24,7 +24,7 @@ The figures and tables of the paper and the Supporting Information.
 | Figure / Table | Content |
 |---|---|
 | Fig S1 | Reference structure used for transmembrane residue alignment |
-| Fig S2 | Elbow analysis and K-means clustering of the feature space |
+| Fig S2 | Elbow analysis and visualisation of K-means clustering |
 | Fig S3 | Sequences per wild-type family in the dataset |
 | Fig S4 | Sequence length distribution in the dataset |
 | Fig S5 | λ<sub>max</sub> distribution in the dataset |
@@ -46,6 +46,6 @@ The figures and tables of the paper and the Supporting Information.
 | Table S3 | Tuned hyperparameters from grid-search optimisation |
 | Table S4 | Reverse ablation: MAE of the six models after adding each residue |
 | Table S5 | Reverse ablation: SHAP importance of the nine added positions |
-| Table S6 | Bond-length alternation at the protonated Schiff base, WT |
-| Table S7 | Bond-length alternation at the protonated Schiff base, G153V |
-| Table S8 | Bond-length alternation at the protonated Schiff base, S254M |
+| Table S6 | Bond-length alternation and local bond-length alternation at the protonated Schiff base, WT |
+| Table S7 | Bond-length alternation and local bond-length alternation at the protonated Schiff base, G153V |
+| Table S8 | Bond-length alternation and local bond-length alternation at the protonated Schiff base, S254M |

@@ -25,7 +25,7 @@ MD simulations and QM/MM bond-length alternation analysis.
 | `md/` | MD system inputs and GROMACS parameters |
 | `qmmm/` | Clustering, representative structures, QSite inputs, bond lengths |
 | `results/` | Reverse ablation tables (Tables S4, S5) |
-| `figures/` | List of the figures and tables in the paper and the Supporting Information |
+| `figures/` | Graphical abstract and the list of figures and tables in the paper and the Supporting Information |
 | `environment/` | Python package versions |
 
 Each folder has its own README.
