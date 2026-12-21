@@ -1,53 +1,51 @@
 # Figures and tables
 
-Where each figure and table in the paper and Supporting Information comes from.
-"Data only" means the data are in this repository but the plotting code is not included.
+The figures and tables of the paper and the Supporting Information.
 
 ## Main text
 
-| Figure | Content | Code | Data |
-|---|---|---|---|
-| Graphical abstract | Study overview | image: `figures/graphical_abstract.png` | — |
-| Fig 1 | ML workflow | schematic | — |
-| Fig 2 | KR2 simulation system | structure image (PyMOL/VMD) | `md/system_preparation/` |
-| Fig 3 | XGBoost parity plot (test set) | data only | `models/selected_six/xgboost_best.pkl`, `data/splits/` |
-| Fig 4 | SHAP summary (XGBoost, test set) | `ml/tune_hyperparameters.py` | `models/selected_six/xgboost_best.pkl`, `data/splits/` |
-| Fig 5A | Pocket volume | calculated with ParKVFinder (not included) | MD output files (not included) |
-| Fig 5B | Pocket hydration | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig 6 | Retinal RMSD | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig 7 | β-ionone ring – Cα153 distance | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig 8 | Retinal torsions and angle | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig 9 | PSB hydrogen bonds | calculated outside the notebook (not included) | MD output files (not included) |
-| Fig 10 | PSB–Asp116 / PSB–Asp251 distances | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig 11 | Bond lengths and BLA | data only | `qmmm/bla/bond_lengths.csv` |
+| Figure | Content |
+|---|---|
+| Graphical abstract | Study overview |
+| Fig 1 | Machine learning framework for predicting the absorption maximum (λ<sub>max</sub>) |
+| Fig 2 | Wild-type KR2 rhodopsin simulation system |
+| Fig 3 | Parity plot of experimental and XGBoost-predicted λ<sub>max</sub> |
+| Fig 4 | SHAP summary plot for the XGBoost model on the test set |
+| Fig 5 | Retinal-binding pocket volume (A) and hydration (B) |
+| Fig 6 | Root mean square deviation of the retinal chromophore |
+| Fig 7 | Distance between the β-ionone ring centre of mass and the Cα atom of residue 153 |
+| Fig 8 | Torsional and geometric descriptors of retinal conformation |
+| Fig 9 | Hydrogen bonding at the retinal protonated Schiff base |
+| Fig 10 | Distance between the protonated Schiff base nitrogen and the carboxylate carbon of Asp116 (A) and Asp251 (B) |
+| Fig 11 | Bond-length alternation of the retinal polyene chain |
 
 ## Supporting Information
 
-| Figure / Table | Content | Code | Data |
-|---|---|---|---|
-| Fig S1 | BR reference structure (5ZIM) | structure image (PyMOL) | `data/alignment/within5A.txt` |
-| Fig S2 | K-means elbow plot and PCA clusters | `ml/kmeans_clustering.py` | `data/processed/imp24encoded.csv` |
-| Fig S3 | Sequences per wild-type family | data only | `data/alignment/labels.csv` (Wildtype column) |
-| Fig S4 | Sequence length distribution | data only | `data/alignment/finaldataset_duplicatefree_with5zim.fas` |
-| Fig S5 | λ<sub>max</sub> distribution | data only | `data/alignment/labels.csv` |
-| Fig S6 | λ<sub>max</sub> in training and test sets | data only | `data/splits/y_train.csv`, `data/splits/y_test.csv` |
-| Fig S7 | 13 baseline models | `ml/train_baseline_models.py` | `models/baseline/` |
-| Fig S8 | 5-fold and 10-fold CV scores | data only; per-fold scores are written by `ml/tune_hyperparameters.py` (`--cv 5` / `--cv 10`, `cv_scores_all.json`) | 5-fold summary in `models/model_configs/best_results.json` |
-| Fig S9 | Parity plots of the six tuned models | data only | `models/selected_six/`, `data/splits/` |
-| Fig S10 | Reverse ablation: radar charts of CV MAE (A) and test MAE (B) | data only; the plotted values are Table S4, written by `ml/reverse_ablation.py` | `results/reverse_ablation/table_s4_*.csv` |
-| Fig S11 | Protein backbone RMSD | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig S12 | Per-residue Cα RMSF | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig S13 | Helix RMSD (H4, H6, H7) | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig S14 | Inter-helix distance H2–H7 | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig S15 | Retinal atomic RMSF | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig S16 | Retinal torsion angles | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig S17 | Retinal radius of gyration | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Fig S18 | Hydrophobic contact occupancy | `md/analysis/md_analysis.ipynb` | trajectories (not included) |
-| Table S1 | MSA ↔ BR ↔ KR2 numbering | — | `data/alignment/` |
-| Table S2 | Default hyperparameters | `ml/train_baseline_models.py` | `models/model_configs/baseline_parameters.yaml` |
-| Table S3 | Tuned hyperparameters | `ml/tune_hyperparameters.py` | `models/model_configs/best_results.json` |
-| Table S4 | Reverse ablation: CV and test MAE of the six models after adding each residue | `ml/reverse_ablation.py` | `results/reverse_ablation/table_s4_cv_mae.csv`, `table_s4_test_mae.csv` |
-| Table S5 | SHAP importance of the nine added positions (XGBoost) | `ml/reverse_ablation.py` | `results/reverse_ablation/table_s5_shap.csv` |
-| Table S6 | Retinal bond lengths and BLA, WT | — | `qmmm/bla/bond_lengths.csv` |
-| Table S7 | Retinal bond lengths and BLA, G153V | — | `qmmm/bla/bond_lengths.csv` |
-| Table S8 | Retinal bond lengths and BLA, S254M | — | `qmmm/bla/bond_lengths.csv` |
+| Figure / Table | Content |
+|---|---|
+| Fig S1 | Reference structure used for transmembrane residue alignment |
+| Fig S2 | Elbow analysis and K-means clustering of the feature space |
+| Fig S3 | Sequences per wild-type family in the dataset |
+| Fig S4 | Sequence length distribution in the dataset |
+| Fig S5 | λ<sub>max</sub> distribution in the dataset |
+| Fig S6 | λ<sub>max</sub> distribution in the training and test sets |
+| Fig S7 | Comparison of 13 regressors trained with default hyperparameters |
+| Fig S8 | 5-fold and 10-fold cross-validation performance of six models |
+| Fig S9 | Parity plots of the six tuned models |
+| Fig S10 | Reverse ablation: effect of additional chromophore-proximal residues |
+| Fig S11 | Backbone RMSD of WT, G153V and S254M |
+| Fig S12 | Per-residue Cα RMSF of WT, G153V and S254M |
+| Fig S13 | Backbone RMSD of transmembrane helices H4, H6 and H7 |
+| Fig S14 | Centre-of-mass distance between helices H2 and H7 |
+| Fig S15 | Atom-level RMSF of the retinal chromophore |
+| Fig S16 | Retinal torsion-angle definitions and distributions |
+| Fig S17 | Radius of gyration of the retinal chromophore |
+| Fig S18 | Hydrophobic contact occupancy around the β-ionone ring |
+| Table S1 | Cross-reference of alignment positions with bacteriorhodopsin and KR2 numbering |
+| Table S2 | Default hyperparameters of the 13 regression models |
+| Table S3 | Tuned hyperparameters from grid-search optimisation |
+| Table S4 | Reverse ablation: MAE of the six models after adding each residue |
+| Table S5 | Reverse ablation: SHAP importance of the nine added positions |
+| Table S6 | Bond-length alternation at the protonated Schiff base, WT |
+| Table S7 | Bond-length alternation at the protonated Schiff base, G153V |
+| Table S8 | Bond-length alternation at the protonated Schiff base, S254M |
