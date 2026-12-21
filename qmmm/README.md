@@ -19,11 +19,20 @@ QM region: retinal chromophore (LYR255); QM/MM boundary between
 LYR255 Cγ (QM) and Cβ (MM), capped with hydrogen.
 The `.mae` structure files named in `MAEFILE:` are not included.
 
+## optimized_retinal/
+The QM/MM-optimised LYR255 residue from each QSite job, extracted from
+the `.01.mae` output (19 files, 68 atoms each):
+`{rep}_{system}_cluster_{n}_retinal_optimized.pdb`. The bond lengths in
+`bla/bond_lengths.csv` (`optimized_A`) are measured from these
+coordinates; the rest of the optimised system is not included.
+
 ## bla/
 `bond_lengths.csv`: C–C and C=C bond lengths before and after
-optimisation (Tables S6–S8). BLA = mean(5 C–C) − mean(5 C=C) along
-C5–C15; the C15=N⁺ bond is excluded. Retinal bond names are given
-next to the CHARMM atom names used in the structures.
+optimisation (Tables S6–S8). `initial_A` is measured from
+`representative_structures/`, `optimized_A` from `optimized_retinal/`.
+BLA = mean(5 C–C) − mean(5 C=C) along C5–C15; the C15=N⁺ bond is
+excluded. Retinal bond names are given next to the CHARMM atom names
+used in the structures.
 
 ## Structures, cluster sizes and QSite jobs
 

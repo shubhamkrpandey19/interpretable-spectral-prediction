@@ -23,7 +23,7 @@ MD simulations and QM/MM bond-length alternation analysis.
 | `ml/` | Encoding, preprocessing, model training, tuning, SHAP, k-means |
 | `models/` | Trained models (13 baseline, 6 tuned) and their settings |
 | `md/` | MD system inputs and GROMACS parameters |
-| `qmmm/` | Clustering, representative structures, QSite inputs, bond lengths |
+| `qmmm/` | Clustering, representative and optimised structures, QSite inputs, bond lengths |
 | `results/` | Reverse ablation tables (Tables S4, S5) |
 | `figures/` | Graphical abstract and the list of figures and tables in the paper and the Supporting Information |
 | `environment/` | Python package versions |
@@ -45,7 +45,8 @@ Run all commands from the repository root. Outputs go to `work/`.
 ## Not included
 - The original dataset table (see `data/raw/README.md`)
 - MD trajectories (available on request)
-- Schrödinger `.mae` structure files and QSite outputs
+- Schrödinger `.mae` structure files and the full QSite output structures
+  (the optimised retinal geometries are in `qmmm/optimized_retinal/`)
 
 ## Citation
 Please cite the paper above (citation details will be added on publication).
